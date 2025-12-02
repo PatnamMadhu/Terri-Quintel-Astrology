@@ -689,6 +689,7 @@ export class Task2Component {
       next: (res) => {
         this.result = res?.data || null;
         this.loading = false;
+        this.form.reset();
       },
       error: () => {
         this.apiError = 'Failed to calculate chart. Please try again.';
