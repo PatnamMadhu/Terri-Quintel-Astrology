@@ -152,7 +152,7 @@ interface ChartResult {
         </div>
 
         <!-- SECTION HEADER -->
-        <div class="section-title">WHEEL • PLANET GRID</div>
+        <div class="section-title">PLANET GRID</div>
 
         <!-- GRID LAYOUT -->
         <div class="wheel-grid-layout">
@@ -173,7 +173,7 @@ interface ChartResult {
                 <span>{{ zodiacSymbols[result.sunSign] }}</span>
               </div>
             </div>
-            <p class="wheel-caption">Animated astrology wheel</p>
+            <p class="wheel-caption">Astrology wheel</p>
           </div>
 
           <!-- PLANET GRID -->
